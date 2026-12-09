@@ -19,3 +19,5 @@ Sends order and shipping emails/SMS. Written in 2018, lightly maintained since.
 npm install
 node index.js
 ```
+
+Configuration: copy `.env.example` to `.env` and fill in the values. `.env` files are git-ignored; never commit secrets.
