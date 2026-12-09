@@ -15,6 +15,8 @@ Sends order and shipping emails/SMS. Written in 2018, lightly maintained since.
 - CommonJS `require` → could be modernized to ESM
 
 ## Run
+Configuration secrets (none required today) belong in a local `.env`: copy `.env.example` to `.env` and fill in the values. `.env*` files are git-ignored.
+
 ```bash
 npm install
 node index.js
